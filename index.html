@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ELEVIO — Webdesign a vývoj webů na míru</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='11' fill='%2304060a'/%3E%3Cpath d='M9 22L14 12L41 4L37 13Z' fill='%238cd4ff'/%3E%3Cpath d='M7 34L12 24L37 16L33 25Z' fill='%23eefaff'/%3E%3Cpath d='M7 42L14 36L40 28L35 38Z' fill='%230780ff'/%3E%3C/svg%3E">
+<meta name="theme-color"  content="#030508">
+<meta name="description" content="Studentské webové studio ELEVIO. Prohlédněte si interaktivní ukázky webů pro malé firmy a živnostníky a připravte si zadání vlastního webu.">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/style.css">
+<script defer src="assets/icons.js"></script>
+<script defer src="assets/workflow.js"></script>
+<script defer src="assets/site.js"></script>
+</head>
+<body>
+<div id="home">
+<a class="skip" href="#obsah">Přeskočit na obsah</a>
+<header class="top">
+<div class="wrap bar">
+<a href="#uvod" class="logo" aria-label="ELEVIO – úvod"></a>
+<nav id="menu" aria-label="Hlavní navigace">
+<a href="#uvod" aria-current="location">Úvod</a><a href="#ukazky">Ukázky</a><a href="#realizace">Projekty</a><a href="#sluzby">Služby</a><a href="#cena">Cena</a><a href="#faq">FAQ</a>
+</nav>
+<div class="tools"><button class="btn primary mini" data-brief>Poptat web <i data-i="arrow-up-right"></i></button><button class="round mobile" id="toggle" aria-expanded="false" aria-label="Menu" aria-controls="menu"><i data-i="menu"></i></button></div>
+</div></header>
+<main id="obsah">
+<section id="uvod" class="hero">
+<div class="wrap stage">
+<div class="art"><img src="assets/symbol.webp" alt="" width="1536" height="1024" fetchpriority="high"></div>
+<div class="intro">
+<div class="eyebrow">Webdesign &amp; vývoj</div>
+<h1>Weby, které vás<br><span class="light">posunou výš.</span></h1>
+<p>Navrhujeme a tvoříme weby na míru pro malé firmy a&nbsp;živnostníky. Od první skici až po spuštění.</p>
+<div class="actions"><a href="#ukazky" class="btn primary">Prohlédnout ukázky <i data-i="arrow-down"></i></a><a href="#sluzby" class="btn ghost">Naše služby <i data-i="arrow-right"></i></a></div>
+</div>
+</div>
+</section>
+<section class="projects wrap" id="ukazky">
+<div class="row heading"><h2>Ukázky webů<span class="dot">.</span></h2>
+<div class="slide-controls"><button class="round" id="prev" aria-label="Předchozí ukázky"><i data-i="arrow-left"></i></button><button class="round" id="next" aria-label="Další ukázky"><i data-i="arrow-right"></i></button></div></div>
+<div id="rail" class="rail" aria-label="Projekty" aria-live="polite"></div>
+<div class="row caption"><p>Interaktivní návrhy pro fiktivní podniky. Vyzkoušejte zákaznickou rezervaci i správu provozu.</p><div id="steps"></div></div>
+</section>
+<section class="block wrap work" id="realizace">
+<div class="eyebrow">Naše dosavadní práce</div><h2>Vytvořené projekty<span class="dot">.</span></h2>
+<div class="work-grid">
+<article class="work-card">
+<button class="work-preview" data-show-project="svijany" aria-label="Zvětšit náhled WordPress šablony MO Svijany"><img src="assets/svijany.webp" alt="Návrh webu MO Svijany v přírodních zelených barvách" width="1200" height="900" loading="lazy"></button>
+<div class="work-copy"><div class="work-meta">WordPress · Vytvořená testovací šablona</div><h3>ČRS MO Svijany</h3><p>Redesign s aktualitami spravovanými jako příspěvky, přehledy revírů, kalkulačkou povolenek a nastavitelnými kontaktními formuláři.</p>
+<div class="work-actions"><button data-show-project="svijany" class="btn ghost">Náš návrh</button><a href="https://mosvijany.cz/" target="_blank" rel="noopener noreferrer" class="btn ghost">Oficiální web <i data-i="arrow-up-right"></i></a></div><p class="work-note">Odkaz vede na oficiální web organizace. Náš náhled představuje připravenou šablonu.</p></div></article>
+<article class="work-card">
+<a class="work-preview elevio-preview" href="#uvod" aria-label="Zobrazit web ELEVIO"><div class="logo" aria-hidden="true"></div><div class="mini-copy">Weby, které vás<br><span class="light">posunou výš.</span></div></a>
+<div class="work-copy"><div class="work-meta">Webdesign · Vlastní projekt</div><h3>ELEVIO</h3><p>Portfolio studia s pěti interaktivními weby, vlastní vizuální identitou, rezervačními formuláři a ukázkou správy provozu.</p><div class="work-actions"><a class="btn ghost" href="#uvod">Prohlédnout web</a><a class="btn ghost" href="#ukazky">Ukázkové weby</a></div></div></article>
+</div></section>
+<section class="block wrap" id="sluzby">
+<div class="cols"><div><div class="eyebrow">Naše služby</div><h2>Co pro vás<br>můžeme <span class="light">vytvořit.</span></h2></div>
+<div class="services">
+<article><i data-i="panels-top-left"></i><div><h3>Web na míru</h3><p>Navrhneme strukturu a pomůžeme s texty. Zákazník snadno najde vaše služby, ceník i kontakt na mobilu i počítači.</p></div></article>
+<article><i data-i="pen-tool"></i><div><h3>Redesign stávajícího webu</h3><p>Projdeme váš současný web, zjednodušíme navigaci a dáme obsahu nový vzhled v barvách vaší značky.</p></div></article>
+<article><i data-i="settings-2"></i><div><h3>WordPress a údržba</h3><p>Chcete sami přidávat aktuality nebo měnit nabídku? Připravíme šablonu pro WordPress a ukážeme vám, jak obsah upravovat.</p></div></article>
+</div></div></section>
+<section class="price wrap" id="cena">
+<div class="quote"><div class="eyebrow">Orientační cena</div><h2>Web od <span class="light">2 500 Kč</span></h2><p>Pro jednoduchou jednostránkovou prezentaci s dodanými podklady. Cenu ovlivní rozsah obsahu, počet stránek i funkce. Doménu a hosting řešíme zvlášť.</p><button class="btn primary" data-brief>Připravit poptávku <i data-i="arrow-up-right"></i></button></div>
+</section>
+<section class="wrap block how"><div class="eyebrow">Spolupráce</div><h2>Od zadání po spuštění<span class="dot">.</span></h2>
+<div class="process"><article><i data-i="compass"></i><h3>Projdeme vaši představu</h3><p>Ujasníme si, kdo na web přichází a co potřebuje vyřídit. Podle toho navrhneme obsah, rozsah a cenu.</p></article><article><i data-i="code-xml"></i><h3>Ukážeme první verzi</h3><p>Na soukromém náhledu si projdete vzhled i funkce. Připomínky zapracujeme ještě před spuštěním.</p></article><article><i data-i="rocket"></i><h3>Předáme hotový web</h3><p>Zkontrolujeme stránky na různých displejích. Dostanete soubory webu a po domluvě pomůžeme s nasazením na váš hosting.</p></article></div></section>
+<section class="wrap block cols" id="faq"><div><div class="eyebrow">FAQ</div><h2>Časté dotazy<span class="dot">.</span></h2></div>
+<div class="answers">
+<details><summary>Co si mám připravit?</summary><p>Stačí krátký popis toho, co děláte a co má návštěvník na webu udělat. Pokud už máte logo, fotografie nebo texty, můžeme z nich vyjít.</p></details>
+<details><summary>Za jak dlouho bude web hotový?</summary><p>Termín domluvíme po upřesnění rozsahu. Záleží na počtu stránek, dostupnosti podkladů a požadovaných funkcích.</p></details>
+<details><summary>Můžu si nechat svou doménu a hosting?</summary><p>Ano. Předem ověříme, jestli váš hosting podporuje zvolené řešení. Přístup k doméně i hostingu zůstává u vás.</p></details>
+<details><summary>Budu si moct upravovat obsah?</summary><p>U WordPressu můžete sami měnit texty a přidávat příspěvky. U statické stránky se úpravy provádějí přímo v souborech webu.</p></details>
+<details><summary>Jsou ukázky skutečné zakázky?</summary><p>Pět ukázkových webů tvoří návrhy pro smyšlené podniky s ilustračními fotografiemi vytvořenými pomocí AI. V sekci Projekty najdete také náš vlastní web a vytvořenou WordPress šablonu pro MO Svijany. Testovací rezervace se ukládají jen v prohlížeči.</p></details>
+</div></section>
+<section class="wrap end"><h2>Máte v hlavě <span class="light">nový web?</span></h2><button class="btn primary" data-brief>Sepsat zadání <i data-i="arrow-up-right"></i></button></section>
+</main>
+<footer class="wrap"><div class="row"><a class="logo" aria-label="ELEVIO" href="#uvod"></a><a class="up" href="#uvod">Zpět nahoru <i data-i="arrow-up"></i></a></div><div class="row"><p>© 2026 ELEVIO · Studentské webové studio</p><p>Závazné objednávky zatím nepřijímáme.</p></div></footer>
+</div>
+<div id="sample" hidden></div>
+<dialog id="brief" aria-labelledby="briefTitle">
+<div class="dialog-body">
+<div class="row"><div class="eyebrow">ELEVIO</div><button class="round" data-close aria-label="Zavřít"><i data-i="x"></i></button></div>
+<h2 id="briefTitle">Zadání webu</h2>
+<p id="info">Připravte si nezávaznou poptávku. Zatím ji můžete uložit nebo zkopírovat. Nic se neodesílá.</p>
+<form id="request">
+<label>Pro koho bude web?<input name="company" required maxlength="110" placeholder="Např. květinářství v Turnově"></label>
+<label>Co potřebujete?<select name="kind"><option>Nový web</option><option>Redesign webu</option><option>WordPress a údržba</option><option>Potřebuji poradit</option></select></label>
+<label>Co má návštěvník na webu zvládnout?<textarea name="goal" maxlength="1600" rows="3" required placeholder="Např. prohlédnout nabídku a rezervovat si termín."></textarea></label>
+<label>Inspirace z našich ukázek<select id="inspiration" name="style"><option value="">Bez preference</option></select></label>
+<button class="btn primary">Sestavit zadání <i data-i="arrow-right"></i></button></form>
+<div id="result" hidden><label>Vaše zadání<textarea rows="8" id="output"></textarea></label><div class="actions"><button id="copy" class="btn primary"><i data-i="copy"></i>Kopírovat</button><button id="save" class="btn ghost"><i data-i="download"></i>Stáhnout TXT</button></div><button class="backlink" id="edit">Upravit údaje</button><p role="status" id="notice"></p></div>
+</div></dialog>
+<dialog id="book" aria-labelledby="bookingTitle"></dialog>
+<dialog id="manage" aria-labelledby="manageTitle"></dialog>
+<dialog id="projectDetail" aria-labelledby="projectTitle"><div class="dialog-body"><div class="row"><div class="eyebrow">WordPress · návrh šablony</div><button class="round" data-close aria-label="Zavřít"><i data-i="x"></i></button></div><h2 id="projectTitle">ČRS MO Svijany</h2><p>Náhled vytvořené testovací šablony. Obsah a termíny v náhledu jsou pouze ilustrační.</p><img class="project-shot" alt="Celý náhled úvodní stránky připravené šablony" src="assets/svijany.webp" width="1200" height="900" loading="lazy"><div class="actions"><a class="btn primary" href="https://mosvijany.cz/" target="_blank" rel="noopener noreferrer">Otevřít oficiální web</a></div></div></dialog>
+<noscript>Pro otevření interaktivních ukázek a přípravu zadání povolte JavaScript.</noscript>
+</body></html>
